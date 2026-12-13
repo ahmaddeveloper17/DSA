@@ -1,0 +1,7 @@
+strategy,load_factor,avg_success_probes,avg_unsuccess_probes
+chaining,0.5,1.11333,0.439736
+linear,0.5,2.55507,3.97382
+chaining,0.7,1.16462,0.7747
+linear,0.7,4.23244,13.3893
+chaining,0.9,1.25261,1.0443
+linear,0.9,32.1159,563.652

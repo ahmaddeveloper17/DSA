@@ -1,0 +1,9 @@
+Data structures organise information so that operations can be performed
+efficiently. A stack is a last in first out structure with push and pop
+operations. A queue is a first in first out structure with enqueue and dequeue
+operations. A linked list stores elements in nodes connected by pointers and
+supports efficient insertion and deletion at known positions. A hash table maps
+keys to values using a hash function and resolves collisions with chaining or
+open addressing. A good hash function spreads keys evenly over the table so that
+search insert and delete stay close to constant time on average. Trees and
+graphs are recursive structures used for hierarchical and network data.
